@@ -28,7 +28,7 @@ AreaVerse is an AI-powered platform that analyzes Guntur city survey responses a
 - JavaScript
 - Chart.js
 - GitHub Pages
-- AI 
+- AI + RAG
 
 ## 📊 Dataset
 
